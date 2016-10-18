@@ -59,7 +59,24 @@ The New Dale-Chall Formula is considered to be an accurate readability formula. 
 
 The Bormuth Readability Index calculates a reading grade level required to read a text based on two factors: 1) character count (average length of characters) rather than syllable count; and 2) average number of familiar words in the sample text. 
 
-#### Results and conclusions
+##### ARI (Automated Readability Index) 
+
+
+
+#### Results, conclusions and observations 
+
+* We did not find any correlation for Flesch-Kincaid, Bormuth, Mean Cloze, Unfamiliar words readability grades with the popularity data. 
+* We did find a slight correlation between ARI and weighed ratings.
+* We found a significant correlation between Dale-Chall test and number of editions. Readability might influence a decision to teach a certain classical novel to secondary school students.  
+* All books we tested score in the 30/40% range of unfamiliar words 
+* Age is not a factor. Jane Austen's work is a couple of decades older, but does not 
+* Popularity differences (??? is this still true) between Jane Austen and Charles Dickens not explained by readability..
+* The popularity of Jane Austen could be explained 
+Jane Austen’s subject matter more “perennial”; Charles Dickens social justice themes less urgent and poignant in contemporary western world? 
+Least popular: The mystery of Edwin Drood and Barnaby Rudge – Lowest rating: Hard Times 
+
+
+But…. Sample size (small oeuvre Jane Austen, only two authors)
 
 #### Bibliography
 
