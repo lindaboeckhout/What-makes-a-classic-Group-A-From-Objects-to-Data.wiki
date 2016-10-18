@@ -10,9 +10,11 @@ Many classic English novelists are still widely read today. It is striking that 
 
 ##### Choice of datasets
 
-For this research we have selected the works of Charles Dickens and Jane Austen. We have chosen these authors because their work is readily available on project Gutenberg, and rated on the website Goodreads. Both authors are considered to be part of the "canon" of English literature. Moreover, they still enjoy a wide contemporary readership and their oeuvres are large enough to compare popular and less popular books. 
+For this research we have selected the works of Charles Dickens and Jane Austen. We have chosen these authors because their work is readily available on project Gutenberg, and rated on the website Goodreads. Both authors are considered to be part of the "canon" of English literature. Moreover, they still enjoy a wide contemporary readership and their oeuvres are large enough to compare popular and less popular books.
+ 
 Jane Austen (16 December 1775 – 18 July 1817) was an English novelist. She is known foremost for for her six major novels. Austen’s protagonists usually belong to the class of British landed gentry. A recurring theme in her work is the dependence of women on marriage, in relation to economic security and social standing. 
-Charles John Huffam Dickens ((7 February 1812 – 9 June 1870) was an English writer and a staunch social critic. He is generally regarded as the greatest novelist of the Victorian era. 
+
+Charles John Huffam Dickens (7 February 1812 – 9 June 1870) was an English writer and a staunch social critic. He is generally regarded as the greatest novelist of the Victorian era. 
 ##### Selected works of Austen and Dickens
 Only fully published novels were selected as part of the dataset. This means that short stories and novellas were excluded. In the case of Jane Austen, this means that the novels that were unfinished at the time of her death were excluded (Lady Susan and Sanditon), as will the Juvenilia, the short stories she wrote before she rose to fame. In the case of Charles Dickens, we will exclude his short stories and novellas like A Christmas Carol as they are usually published in ever-varying collections. This restriction is made because we want to make an accurate comparison between the readability of a novel and the popularity, and the popularity of short stories, individual novellas and compilations is hard to ascertain. Picture books and abridged versions were also excluded: the popularity of certain editions (like picture books) were beyond the scope of this research and abridged versions would not give an accurate representation of the contemporary readability of the original work.
 
