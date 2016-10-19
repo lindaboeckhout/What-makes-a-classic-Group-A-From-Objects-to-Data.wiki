@@ -48,7 +48,7 @@ It is important to realise that the popularity on goodreads.com does not indicat
 ##### Retrieval of data
 
 ###### Books 
-At first, we had planned to retrieve the book data by using the Project Gutenberg API. While we were able to work with the API, it turned out that there were in many cases several versions of a certain book online. We were also able to load books directly into Rstudio, which automatically cleaned out the licensing information. However, we were not able to get the text in a workable format. To get the textfiles that contain an entire book, we had to work with manual retrieval.  
+At first, we had planned to retrieve the book data by using the Project Gutenberg API. While we were able to work with the API, it turned out that there were in many cases several versions of a certain book online. We were also able to load books directly into Rstudio, which automatically cleaned out the licensing information. However, we were not able to get the text in a workable format. To get the text files that contain an entire book, we had to work with manual retrieval.  
 
 ##### Processing the data
 
@@ -61,7 +61,7 @@ Once TreeTagger and koRpus worked, we were able to run several readability formu
 
 ##### New Dale-Chall formula 
 
-The New Dale-Chall Formula is considered to be an accurate readability formula. It is based on the use of familiar words, rather than syllable or letter counts. Various research shows that readers usually find it easier to read, understand and remember a text when a familiar . 
+The New Dale-Chall Formula is considered to be an accurate readability formula. It is based on the use of familiar words, rather than syllable or letter counts. Various research shows that readers usually find it easier to read, understand and remember a text when both words and subject matter is familiar. 
 
 ##### Flesch-Kincaid formula 
 
