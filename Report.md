@@ -82,6 +82,7 @@ The Automated Readability Index works with ratios representing word difficulty (
 ![](https://github.com/lindaboeckhout/What-makes-a-classic-Group-A-From-Objects-to-Data/blob/master/Scatterplot%20overall%20success%20vs%20ARI.jpeg?raw=true)
 * We found a significant correlation between the Dale-Chall test and number of editions. 
 ![](https://github.com/lindaboeckhout/What-makes-a-classic-Group-A-From-Objects-to-Data/blob/master/Scatterplot%20overall%20success%20vs%20D-C.jpeg?raw=true)
+
 Readability might influence a decision to teach a certain classical novel to secondary school students.  
 * All books we tested score in the 30/40% range of unfamiliar words 
 * Age is not a factor. Jane Austen's work is a couple of decades older, but it is evidently not harder to read for contemporary readers and does not contain more unfamiliar words than the works by Dickens. 
