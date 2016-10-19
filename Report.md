@@ -38,7 +38,7 @@ The parameters for popularity were manually retrieved from Goodreads.com on Thur
 * Number of editions 
 * Number of reviews
 
-We have chosen to create our popularity rating, based on all the above mentioned parameters, because we felt it would be unfair to only take the rating into account. Some of the books in our data set are published, rated and reviewed far more often than others. While ratings, number of editions and number of reviews do not say anything about the extent to which these books are valued, it does reveal their popularity. 
+We have chosen to create our popularity rating, based on all the above mentioned parameters, because we felt it would be unfair to only take the rating into account. Some of the books in our data set are published, rated and reviewed far more often than others. While ratings, number of editions and number of reviews do not say anything about the extent to which these books are valued, it does reveal their popularity. We took Pride and Prejudice, the book with the highest score overall as 100%. While it might sound odd to choose the outlier as the standard, Pride and Prejudice is best scoring classical novel on Goodreads. It is therefore fair to take it as the maximum score for our data set of books. 
 
 ![](https://github.com/lindaboeckhout/What-makes-a-classic-Group-A-From-Objects-to-Data/blob/master/IMG_0534.JPG?raw=true)
 
