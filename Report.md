@@ -6,13 +6,18 @@
 
 Many classic English novelists are still widely read today. It is striking that certain works enjoy a wider contemporary readership than other works of the same author. The object of this research is to ascertain whether there is a correlation between readability of a certain work of a popular author and its contemporary popularity. As an indicative factor in determining popularity we take the ratings from the website Goodreads.com.
 
+* Is the contemporary popularity of a novel related to its readability? ​
+* Do differences in readability explain differences in contemporary popularity between various novels of the same author?
+
 The answers of this research are relevant to the field of English literature studies. If readability turns out to be related to the popularity of certain works, it might explain why certain works of acclaimed authors enjoy a wider contemporary popularity than other works. If there is no correlation at all, alternative explanations have to be sought, for instance in the subject matter of the book.
+
+All the members of our group come from very different backgrounds (Mathematics, Communication and Information Studies and Religious Studies). We decided on books as a subject because all of us were interested in doing something with language. Both Lenka and Linda's initial proposals were concerned with change in complexity of language, which in turn lead us to the research questions. 
 
 #### Method
 
 ##### Selection of datasets
 
-For this research we have selected the works of Charles Dickens and Jane Austen. We have chosen these authors because their work is readily available on project Gutenberg, and rated on the website Goodreads. Both authors are considered to be part of the canon of English literature. Moreover, they still enjoy a wide contemporary readership and their oeuvres are large enough to compare popular and less popular books. All the members of our group come from very different backgrounds (Mathematics, Communication and Information Studies and Religious Studies). We decided on books as a subject because all of us were interested in doing something with language. Lenka's initial proposal was concerned with change in complexity of language, which lead us to the research question. 
+For this research we have selected the works of Charles Dickens and Jane Austen. We have chosen these authors because their work is readily available on project Gutenberg, and rated on the website Goodreads. Both authors are considered to be part of the canon of English literature. Moreover, they still enjoy a wide contemporary readership and their oeuvres are large enough to compare popular and less popular books. 
  
 Jane Austen (16 December 1775 – 18 July 1817) was an English novelist. She is known foremost for for her six major novels. Austen’s protagonists usually belong to the class of British landed gentry. A recurring theme in her work is the dependence of women on marriage, in relation to economic security and social standing. 
 
@@ -85,11 +90,7 @@ We propose that the enduring popularity of Jane Austen could be explained by her
 
 A lot of exciting research is being done with respect to finding the reasons behind the magic of an alluring book. This technology could even be used for the prediction of the success of a novel. One example is the measuring of a “good read” or at least its critical and commercial success by machine learning through algorithms. One of the factors seem to be an active and not overly descriptive style. It would be interesting to test established classics like the books we used in our research for these qualities. 
 ​
-It would also be interesting to test the correlation with other authors popularity, Dale-Chall and ARI comparison​
-​
-Wider analysis of subject matter and other factors in relation to popularity 
-
-
+It would also be interesting to test the correlation we found with works of other authors or to conduct a wider analysis of subject matter and other factors in relation to popularity.  
 
 #### Bibliography
 
