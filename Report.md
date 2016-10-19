@@ -88,5 +88,18 @@ Chandler, Otis, "About us" https://www.goodreads.com/about/us, retrieved 18 Octo
 
 Harris, Jocelyn. “Jane Austen.” In The Cambridge Companion to English Novelists:, by Adrian Poole, edited by Adrian Poole, 98–115. Cambridge: Cambridge University Press, 2009.
 
+#### Tools 
+
+https://reaktanz.de/R/pckg/koRpus/koRpus.pdf
+
+https://rdrr.io/
+
+http://www.readabilityformulas.com/
+
+https://www.rfp-templates.com/readability-scores/
+
+http://www.r-tutor.com/elementary-statistics/numerical-measures/correlation-coefficient
+
+http://wilderdom.com/301/int/cor.html
 
 
