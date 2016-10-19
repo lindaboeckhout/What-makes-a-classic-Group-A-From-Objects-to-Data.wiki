@@ -103,6 +103,8 @@ Harris, Jocelyn. “Jane Austen.” In The Cambridge Companion to English Noveli
 
 Van Steenhuyse, V., Krikowa, Natalie, & Edrei, Shawn. (2013). Jane Austen's pride and prejudice in cyberspace: Charting the worldmaking practices of online fandom. Crossing Channels, Crossing Realms : Immersive Worlds and Transmedia Narratives, 2013.
 
+Rothman, Joshua. An Attempt to discover the Laws of Literature. http://www.newyorker.com/books/page-turner/an-attempt-to-discover-the-laws-of-literature
+
 #### Tools 
 
 koRpus package in Rstudio: https://reaktanz.de/R/pckg/koRpus/koRpus.pdf
