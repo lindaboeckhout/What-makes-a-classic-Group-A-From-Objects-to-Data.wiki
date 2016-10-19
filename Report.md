@@ -38,10 +38,9 @@ The parameters for popularity were manually retrieved from Goodreads.com on Thur
 * Number of editions 
 * Number of reviews
 
-We have chosen to create our popularity rating, because we felt it would be unfair to only take the rating into account. Some of the books in our dataset are published, rated and reviewed far more often than others. While ratings, number of editions and number of reviews do not say anything about the extent to which these books are valued, it does reveal their popularity. 
+We have chosen to create our popularity rating, based on all the above mentioned parameters, because we felt it would be unfair to only take the rating into account. Some of the books in our data set are published, rated and reviewed far more often than others. While ratings, number of editions and number of reviews do not say anything about the extent to which these books are valued, it does reveal their popularity. 
 
-(here an explanation of the weighing process) 
-
+![](https://github.com/lindaboeckhout/What-makes-a-classic-Group-A-From-Objects-to-Data/blob/master/IMG_0534.JPG?raw=true)
 
 It is important to realise that the popularity on goodreads.com does not indicate the historical and cultural relevancy of a certain work, nor does it indicate, for instance, whether a book is still widely read and studied in schools and universities. It does, however, indicate the attraction a certain work still holds for contemporary readers, which is relevant to our research.
 
