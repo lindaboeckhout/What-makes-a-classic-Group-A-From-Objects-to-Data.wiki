@@ -79,6 +79,7 @@ The Automated Readability Index works with ratios representing word difficulty (
 
 * We did not find any correlation for Flesch-Kincaid, Bormuth, Mean Cloze, Unfamiliar words readability grades with the popularity data. 
 * We did find a slight correlation between ARI and weighed ratings.
+
 * We found a significant correlation between the Dale-Chall test and number of editions. Readability might influence a decision to teach a certain classical novel to secondary school students.  
 * All books we tested score in the 30/40% range of unfamiliar words 
 * Age is not a factor. Jane Austen's work is a couple of decades older, but it is evidently not harder to read for contemporary readers and does not contain more unfamiliar words than the works by Dickens. 
