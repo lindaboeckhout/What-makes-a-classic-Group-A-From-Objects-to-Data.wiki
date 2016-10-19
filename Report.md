@@ -80,7 +80,7 @@ ARI (Automated Readability Index)
 * Popularity differences (??? is this still true) between Jane Austen and Charles Dickens not explained by readability..
 
 We propose that the enduring popularity of Jane Austen could be explained by her “perennial” subject matter with regards to love and marriage. Charles Dickens social justice themes have in later years perhaps become less urgent and poignant in contemporary western world.  
-Some examples of Dickens' work are apparently somewhat of an acquired taste. They are less widely read, but when people do read them they are rated similarly. A similar thing happens with Austen's mature novel Persuasion: it is not as widely read but has high ratings. Hard Times has the lowest rating, perhaps because it is very short. 
+Some examples of Dickens' work are apparently somewhat of an acquired taste. They are less widely read, but when people do read them they are rated similarly; like for instance The Mystery of Edwin Drood and Barnaby Rudge. A similar thing happens with Austen's mature novel Persuasion: it is not as widely read but has high ratings. Hard Times has the lowest rating, perhaps because it is very short. 
 
 ##### Suggestions for further research 
 
