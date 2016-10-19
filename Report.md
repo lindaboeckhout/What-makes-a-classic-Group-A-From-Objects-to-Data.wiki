@@ -54,7 +54,7 @@ At first, we had planned to retrieve the book data by using the Project Gutenber
 ###### Parsing the books 
 We manually removed the Project Gutenberg license information. To be able to run readability formulas on the text files, we needed to use a tokenizing program called TreeTagger. Getting TreeTagger to work was one of the bigger challenges. The Rstudio package for text analysis, koRpus, does need TreeTagger to tokenize the text. 
 
-Once TreeTagger and koRpus worked, we were able to run several readability formulas instead of limiting ourselves to the proposed Flesch-Kincaid. We took care to repeat our 
+Once TreeTagger and koRpus worked, we were able to run several readability formulas instead of limiting ourselves to the proposed Flesch-Kincaid. We took care to repeat our tests a couple of times and checked our data against the scales of the respective readability tests. 
 
 #### Overview of the used readability formulas 
 
