@@ -10,13 +10,15 @@ The answers of this research are relevant to the field of English literature stu
 
 #### Method
 
-##### Choice of datasets
+##### Selection of datasets
 
 For this research we have selected the works of Charles Dickens and Jane Austen. We have chosen these authors because their work is readily available on project Gutenberg, and rated on the website Goodreads. Both authors are considered to be part of the "canon" of English literature. Moreover, they still enjoy a wide contemporary readership and their oeuvres are large enough to compare popular and less popular books.
  
 Jane Austen (16 December 1775 – 18 July 1817) was an English novelist. She is known foremost for for her six major novels. Austen’s protagonists usually belong to the class of British landed gentry. A recurring theme in her work is the dependence of women on marriage, in relation to economic security and social standing. 
 
 Charles Dickens (7 February 1812 – 9 June 1870) was an English writer and a staunch social critic. He is generally regarded as the greatest novelist of the Victorian era.
+
+The work of both authors is frequently adapted for film and television, and often inspires other creative work. Jane Austen's work especially has lead to countless spin-offs and is even the subject of an internet subculture (the Janeites).(Van Steenhuyse et. al, 2013) 
  
 ##### Selected works of Austen and Dickens
 Only fully published novels were selected as part of the dataset. This means that short stories and novellas were excluded. In the case of Jane Austen, this means that the novels that were unfinished at the time of her death were excluded (Lady Susan and Sanditon), as will the Juvenilia, the short stories she wrote before she rose to fame. In the case of Charles Dickens, we will exclude his short stories and novellas like A Christmas Carol as they are usually published in ever-varying collections. This restriction is made because we want to make an accurate comparison between the readability of a novel and the popularity, and the popularity of short stories, individual novellas and compilations is hard to ascertain. Picture books and abridged versions were also excluded: the popularity of certain editions (like picture books) were beyond the scope of this research and abridged versions would not give an accurate representation of the contemporary readability of the original work.
@@ -31,7 +33,10 @@ The parameters for popularity were manually retrieved from Goodreads.com on Thur
 3. Number of editions 
 4. Number of reviews
 
+We have chosen to create our popularity rating, because we felt it would be unfair to only take the rating into account. Some of the books in our dataset are published, rated and reviewed far more often than others. While ratings, number of editions and number of reviews do not say anything about the extent to which these books are valued, it does reveal their popularity. 
+
 (here an explanation of the weighing process) 
+
 
 It is important to realise that the popularity on goodreads.com does not indicate the historical and cultural relevancy of a certain work, nor does it indicate, for instance, whether a book is still widely read and studied in schools and universities. It does, however, indicate the attraction a certain work still holds for contemporary readers, which is relevant to our research.
 
@@ -45,7 +50,7 @@ At first, we had planned to retrieve the book data by using the Project Gutenber
 ###### Parsing the books 
 We manually removed the Project Gutenberg license information. To be able to run readability formulas on the text files, we needed to use a tokenizing program called TreeTagger. Getting TreeTagger to work was one of the bigger challenges. The Rstudio package for text analysis, koRpus, does need TreeTagger to tokenize the text. 
 
-Once TreeTagger and koRpus worked, we were able to run several readability formulas instead of limiting ourselves to the proposed Flesch-Kincaid. 
+Once TreeTagger and koRpus worked, we were able to run several readability formulas instead of limiting ourselves to the proposed Flesch-Kincaid. We took care to repeat our 
 
 #### Overview of the used readability formulas 
 
@@ -55,13 +60,15 @@ The New Dale-Chall Formula is considered to be an accurate readability formula. 
 
 ##### Flesch-Kincaid formula 
 
+The Flesch–Kincaid formula was developed (under auspices of the U.S. Navy) by J. Peter Kincaid and his team, and partly based on the Flesch reading ease test. It is widely used to assess readability but only takes the length of sentences, syllables and words into account. It does not use a word list. 
+
 ##### Bormuth formula 
 
 The Bormuth Readability Index calculates a reading grade level required to read a text based on two factors: 1) character count (average length of characters) rather than syllable count; and 2) average number of familiar words in the sample text. 
 
 ##### ARI (Automated Readability Index) 
 
-
+ARI (Automated Readability Index) 
 
 #### Results, conclusions and observations 
 
@@ -69,14 +76,17 @@ The Bormuth Readability Index calculates a reading grade level required to read 
 * We did find a slight correlation between ARI and weighed ratings.
 * We found a significant correlation between Dale-Chall test and number of editions. Readability might influence a decision to teach a certain classical novel to secondary school students.  
 * All books we tested score in the 30/40% range of unfamiliar words 
-* Age is not a factor. Jane Austen's work is a couple of decades older, but does not 
+* Age is not a factor. Jane Austen's work is a couple of decades older, but it is evidently not harder to read for contemporary readers and does not contain more unfamiliar words than the works by Dickens. 
 * Popularity differences (??? is this still true) between Jane Austen and Charles Dickens not explained by readability..
 * The popularity of Jane Austen could be explained 
 Jane Austen’s subject matter more “perennial”; Charles Dickens social justice themes less urgent and poignant in contemporary western world? 
-Least popular: The mystery of Edwin Drood and Barnaby Rudge – Lowest rating: Hard Times 
+Least popular: The mystery of Edwin Drood and Barnaby Rudge – 
+* Hard Times has the lowest rating, perhaps because it is very short. 
 
 
 But…. Sample size (small oeuvre Jane Austen, only two authors)
+
+
 
 #### Bibliography
 
@@ -88,9 +98,11 @@ Chandler, Otis, "About us" https://www.goodreads.com/about/us, retrieved 18 Octo
 
 Harris, Jocelyn. “Jane Austen.” In The Cambridge Companion to English Novelists:, by Adrian Poole, edited by Adrian Poole, 98–115. Cambridge: Cambridge University Press, 2009.
 
+Van Steenhuyse, V., Krikowa, Natalie, & Edrei, Shawn. (2013). Jane Austen's pride and prejudice in cyberspace: Charting the worldmaking practices of online fandom. Crossing Channels, Crossing Realms : Immersive Worlds and Transmedia Narratives, 2013.
+
 #### Tools 
 
-https://reaktanz.de/R/pckg/koRpus/koRpus.pdf
+koRpus package in Rstudio: https://reaktanz.de/R/pckg/koRpus/koRpus.pdf
 
 https://rdrr.io/
 
