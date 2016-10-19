@@ -28,10 +28,10 @@ Only fully published novels were selected as part of the dataset. This means tha
 Goodreads is the world’s largest site for readers and book recommendations. Goodreads states their mission is to help people find and share books they love. Goodreads launched in January 2007.
 
 The parameters for popularity were manually retrieved from Goodreads.com on Thursday the 6th of October. We have taken the following factors into account: 
-1. Overall rating (scale of 1-5) 
-2. Number of ratings 
-3. Number of editions 
-4. Number of reviews
+* Overall rating (scale of 1-5) 
+* Number of ratings 
+* Number of editions 
+* Number of reviews
 
 We have chosen to create our popularity rating, because we felt it would be unfair to only take the rating into account. Some of the books in our dataset are published, rated and reviewed far more often than others. While ratings, number of editions and number of reviews do not say anything about the extent to which these books are valued, it does reveal their popularity. 
 
