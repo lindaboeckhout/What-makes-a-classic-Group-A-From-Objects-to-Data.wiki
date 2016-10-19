@@ -80,7 +80,7 @@ The Automated Readability Index works with ratios representing word difficulty (
 * We did find a slight correlation between ARI and weighed ratings.
 ![](https://github.com/lindaboeckhout/What-makes-a-classic-Group-A-From-Objects-to-Data/blob/master/Scatterplot%20overall%20success%20vs%20ARI.jpeg?raw=true)
 * We found a significant correlation between the Dale-Chall test and number of editions. 
-
+![](https://github.com/lindaboeckhout/What-makes-a-classic-Group-A-From-Objects-to-Data/blob/master/14800976_1241539425897544_1761200825_n.jpg?raw=true)
 ![](https://github.com/lindaboeckhout/What-makes-a-classic-Group-A-From-Objects-to-Data/blob/master/Scatterplot%20overall%20success%20vs%20D-C.jpeg?raw=true)
 
 Readability might influence a decision to teach a certain classical novel to secondary school students.  
