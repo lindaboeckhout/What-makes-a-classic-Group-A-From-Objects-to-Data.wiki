@@ -12,7 +12,7 @@ The answers of this research are relevant to the field of English literature stu
 
 ##### Selection of datasets
 
-For this research we have selected the works of Charles Dickens and Jane Austen. We have chosen these authors because their work is readily available on project Gutenberg, and rated on the website Goodreads. Both authors are considered to be part of the "canon" of English literature. Moreover, they still enjoy a wide contemporary readership and their oeuvres are large enough to compare popular and less popular books.
+For this research we have selected the works of Charles Dickens and Jane Austen. We have chosen these authors because their work is readily available on project Gutenberg, and rated on the website Goodreads. Both authors are considered to be part of the canon of English literature. Moreover, they still enjoy a wide contemporary readership and their oeuvres are large enough to compare popular and less popular books. All the members of our group come from very different backgrounds (Mathematics, Communication and Information Studies and Religious Studies). We decided on books as a subject because all of us were interested in doing something with language. Lenka's initial proposal was concerned with change in complexity of language, which lead us to the research question. 
  
 Jane Austen (16 December 1775 – 18 July 1817) was an English novelist. She is known foremost for for her six major novels. Austen’s protagonists usually belong to the class of British landed gentry. A recurring theme in her work is the dependence of women on marriage, in relation to economic security and social standing. 
 
@@ -74,15 +74,15 @@ ARI (Automated Readability Index)
 
 * We did not find any correlation for Flesch-Kincaid, Bormuth, Mean Cloze, Unfamiliar words readability grades with the popularity data. 
 * We did find a slight correlation between ARI and weighed ratings.
-* We found a significant correlation between Dale-Chall test and number of editions. Readability might influence a decision to teach a certain classical novel to secondary school students.  
+* We found a significant correlation between the Dale-Chall test and number of editions. Readability might influence a decision to teach a certain classical novel to secondary school students.  
 * All books we tested score in the 30/40% range of unfamiliar words 
 * Age is not a factor. Jane Austen's work is a couple of decades older, but it is evidently not harder to read for contemporary readers and does not contain more unfamiliar words than the works by Dickens. 
 * Popularity differences (??? is this still true) between Jane Austen and Charles Dickens not explained by readability..
-* The popularity of Jane Austen could be explained 
-Jane Austen’s subject matter more “perennial”; Charles Dickens social justice themes less urgent and poignant in contemporary western world? 
-Least popular: The mystery of Edwin Drood and Barnaby Rudge – 
-* Hard Times has the lowest rating, perhaps because it is very short. 
 
+We propose that the enduring popularity of Jane Austen could be explained by her “perennial” subject matter with regards to love and marriage. Charles Dickens social justice themes have in later years perhaps become less urgent and poignant in contemporary western world.  
+Some examples of Dickens' work are apparently somewhat of an acquired taste. They are less widely read, but when people do read them they are rated similarly. A similar thing happens with Austen's mature novel Persuasion: it is not as widely read but has high ratings. Hard Times has the lowest rating, perhaps because it is very short. 
+
+##### Suggestions for further research 
 
 But…. Sample size (small oeuvre Jane Austen, only two authors)
 
