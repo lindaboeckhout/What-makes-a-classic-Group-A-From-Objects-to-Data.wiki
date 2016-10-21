@@ -89,7 +89,7 @@ Using readability formulas in RStudio is also rather simple with koRpus package,
 The New Dale-Chall Formula is considered to be an accurate readability formula. It is based on the use of familiar words, rather than syllable or letter counts. Various research shows that readers usually find it easier to read, understand and remember a text when both words and subject matter is familiar. 
 
 In order to get the list in the required format, we had to use the commands we learned in shell, because the list must have only one word per line.
-cat list.txt | sed -E  "s/\t/\n/" | grep  -E ^[A-Z]?[a-z]+  > formatted_list.txt
+> cat list.txt | sed -E  "s/\t/\n/" | grep  -E ^[A-Z]?[a-z]+  > formatted_list.txt
 
 ##### Flesch-Kincaid formula 
 
