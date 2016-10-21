@@ -118,6 +118,17 @@ In order to see which of our variables are correlated we used the cor formula fr
 ![](https://github.com/lindaboeckhout/What-makes-a-classic-Group-A-From-Objects-to-Data/blob/master/14800976_1241539425897544_1761200825_n.jpg?raw=true)
 ![](https://github.com/lindaboeckhout/What-makes-a-classic-Group-A-From-Objects-to-Data/blob/master/Scatterplot%20overall%20success%20vs%20D-C.jpeg?raw=true)
 
+* Another interesting finding was the difference between the overall success and the number of editions of Dickens versus the overall success and the number of editions of Austen. 
+
+![](https://github.com/lindaboeckhout/What-makes-a-classic-Group-A-From-Objects-to-Data/blob/master/Means%20number%20of%20editions%20vs%20overall%20success%20for%20Austen%20vs%20Dickens.png?raw=true)
+
+To check the significance between these differences, we ran a Welch's 2-sample t-test and a test for effectsize (Cohen's d, effsize package) in Rstudio, like this:
+> t.test(overallsuccessausten, overallsuccessdickens, var.equal=FALSE, paired=FALSE)
+
+> cohen.d(numberofeditions_austen, numberofeditions_dickens, pooled=TRUE, paired=FALSE, na.rm=FALSE, hedges.correction=FALSE, conf.level=0.95, noncentral=FALSE)
+
+The outcome of these tests concluded that, on average, the overall success of Austen's books higher was (M= 53.54), than the overall success of Dickens' books (M= 29.64). This difference, -23.9, BCa 95% CI [-0.69; 43.49], was not significant, t(5.26)= 2.46, p= 0.055, and represented a large effect, d= 1.826. Also, on average, the number of editions for Austen's books was higher (M= 1484), than the number of editions for Dickens' books (M= 510). This difference, -974, BCa 95% CI [241.5; 1706.5] did turn out to be significant, t= 3.18, p= 0.02, and represented a large effect, d= 1.873.
+
 Readability might influence a decision to teach a certain classical novel to secondary school students.  
 * All books we tested score in the 30/40% range of unfamiliar words 
 * Age is not a factor. Jane Austen's work is a couple of decades older, but it is evidently not harder to read for contemporary readers and does not contain more unfamiliar words than the works by Dickens. 
