@@ -80,7 +80,8 @@ The Automated Readability Index works with ratios representing word difficulty (
 
 
 
-* We did not find any correlation for Flesch-Kincaid, Bormuth, Mean Cloze, Unfamiliar words readability grades with the popularity data. 
+* We did not find any correlation for Flesch-Kincaid, Bormuth, Mean Cloze, Unfamiliar words readability grades with the popularity data.
+![](https://github.com/lindaboeckhout/What-makes-a-classic-Group-A-From-Objects-to-Data/blob/master/correlation.jpeg?raw=true)
 * We did find a slight correlation between ARI and weighed ratings.
 ![](https://github.com/lindaboeckhout/What-makes-a-classic-Group-A-From-Objects-to-Data/blob/master/Scatterplot%20overall%20success%20vs%20ARI.jpeg?raw=true)
 * We found a significant correlation between the Dale-Chall test and number of editions. 
