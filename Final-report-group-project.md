@@ -107,9 +107,8 @@ The Automated Readability Index works with ratios representing word difficulty (
 
 #### Calculation of correlation
 
-In order to see which of our variables are correlated we used the cor formula from RStudio.
+In order to see which of our variables are correlated we used the cor formula from RStudio. From this data we could see which formulas gave values that were more connected to the success of the book. Cor formula calculates correlation coefficient of two variables as their covariance divided by the product of their individual standard deviations. It is a normalized measurement of how the two are linearly related. 
 > cor(as.numeric(data$'Number of ratings %'), as.numeric(data$'ARI'))
-From this data we could see which formulas gave values that were more connected to the success of the book. Cor formula calculates correlation coefficient of two variables as their covariance divided by the product of their individual standard deviations. It is a normalized measurement of how the two are linearly related. 
 
 * We did not find any significant correlation for Flesch-Kincaid, Bormuth, Mean Cloze, Unfamiliar words readability grades with the popularity data.
 ![](https://github.com/lindaboeckhout/What-makes-a-classic-Group-A-From-Objects-to-Data/blob/master/correlation.jpeg?raw=true)
