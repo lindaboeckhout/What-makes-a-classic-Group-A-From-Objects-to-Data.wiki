@@ -90,13 +90,13 @@ The Automated Readability Index works with ratios representing word difficulty (
 Readability might influence a decision to teach a certain classical novel to secondary school students.  
 * All books we tested score in the 30/40% range of unfamiliar words 
 * Age is not a factor. Jane Austen's work is a couple of decades older, but it is evidently not harder to read for contemporary readers and does not contain more unfamiliar words than the works by Dickens. 
-* Popularity differences (??? is this still true) between Jane Austen and Charles Dickens not explained by readability..
+* Popularity differences between Jane Austen and Charles Dickens cannot explained by readability.
 
 We propose that the enduring popularity of Jane Austen could be explained by her “perennial” subject matter with regards to love and marriage. Charles Dickens social justice themes have in later years perhaps become less urgent and poignant in contemporary western world. Some examples of Dickens' work are apparently somewhat of an acquired taste. They are less widely read, but when people do read them they are rated similarly; like for instance The Mystery of Edwin Drood and Barnaby Rudge. A similar thing happens with Austen's mature novel Persuasion: it is not as widely read but has high ratings. Hard Times has the lowest rating, perhaps because it is very short. 
 
 ##### Suggestions for further research 
 
-A lot of exciting research is being done with respect to finding the reasons behind the magic of an alluring book. This technology could even be used for the prediction of the success of a novel. One example is the measuring of a “good read” or at least its critical and commercial success by machine learning through algorithms. One of the factors seem to be an active and not overly descriptive style. It would be interesting to test established classics like the books we used in our research for these qualities. 
+A lot of exciting research is being done with respect to finding the reasons behind the magic of an alluring book. This technology could even be used for the prediction of the success of a novel. One example is the measuring of a “good read” or at least its critical and commercial success by machine learning through algorithms. One of the factors seem to be an active and not overly descriptive style. It would be interesting to test established classics like the books we used in our research for these qualities.
 ​
 It would also be interesting to test the correlation we found with works of other authors or to conduct a wider analysis of subject matter and other factors in relation to popularity.  
 
