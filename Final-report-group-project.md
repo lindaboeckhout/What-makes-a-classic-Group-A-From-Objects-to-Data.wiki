@@ -44,10 +44,27 @@ We have chosen to create our popularity rating, based on all the above mentioned
 
 It is important to realise that the popularity on goodreads.com does not indicate the historical and cultural relevancy of a certain work, nor does it indicate, for instance, whether a book is still widely read and studied in schools and universities. It does, however, indicate the attraction a certain work still holds for contemporary readers, which is relevant to our research.
 
+In order to get the grades in proportion we decided to present them in percentages of the outlier "Pride and Prejudice"  which has the 100% on every scale. Changing these raw values to percentages was easy using RStudio. 
+
+> data<-readODS::read_ods('PopularityDataReadability.ods')
+
+> data$`overall rating` <- as.numeric(data$`overall rating`)
+
+> r<-data$`overall rating`
+
+> rG<-r*100/max(r) // grades were calculated as the percentage of maximum
+
+> total<-(revG+ratG+eG+rG)/4 // total success grade was calculated as the average of four percentages
+
+> data["Overall rating %"]<-rG
+
+> saveRDS(data,file = "data.rds")
+
+
 ##### Retrieval of data
 
 ###### Books 
-At first, we had planned to retrieve the book data by using the Project Gutenberg API. While we were able to work with the API, it turned out that there were in many cases several versions of a certain book online. We were also able to load books directly into Rstudio, which automatically cleaned out the licensing information. However, we were not able to get the text in a workable format. To get the text files that contain an entire book, we had to work with manual retrieval.  
+At first, we had planned to retrieve the book data by using the Project Gutenberg API. While we were able to work with the API, it turned out that there were in many cases several versions of a certain book online. We were also able to load books directly into RStudio, which automatically cleaned out the licensing information. However, we were not able to get the text in a workable format. To get the text files that contain an entire book, we had to work with manual retrieval.  
 
 ##### Processing the data
 
@@ -58,9 +75,21 @@ Once TreeTagger and koRpus worked, we were able to run several readability formu
 
 #### Overview of the used readability formulas 
 
+Using readability formulas in RStudio is also rather simple with koRpus package, but time-consuming. In order to have more parameters we decided to use 4 different formulas, 2 that use a word list and 2 that don't. The only thing koRpus needs for you to set up as the environment variable is language. 
+
+> koRpus::set.kRp.env(TT.cmd='treetagger/cmd/tree-tagger-english', lang='en')
+
+> tokSAS<-koRpus::tokenize('Downloads/SenseandSensibility_JaneAusten.txt')
+
+> sasDC<-koRpus::dale.chall(tokSAS,'formatted_list.txt')
+
+
 ##### New Dale-Chall formula 
 
 The New Dale-Chall Formula is considered to be an accurate readability formula. It is based on the use of familiar words, rather than syllable or letter counts. Various research shows that readers usually find it easier to read, understand and remember a text when both words and subject matter is familiar. 
+
+In order to get the list in the required format, we had to use the commands we learned in shell, because the list must have only one word per line.
+cat list.txt | sed -E  "s/\t/\n/" | grep  -E ^[A-Z]?[a-z]+  > formatted_list.txt
 
 ##### Flesch-Kincaid formula 
 
@@ -78,9 +107,11 @@ The Automated Readability Index works with ratios representing word difficulty (
 
 #### Calculation of correlation
 
+In order to see which of our variables are correlated we used the cor formula from RStudio.
+> cor(as.numeric(data$'Number of ratings %'), as.numeric(data$'ARI'))
+From this data we could see which formulas gave values that were more connected to the success of the book. Cor formula calculates correlation coefficient of two variables as their covariance divided by the product of their individual standard deviations. It is a normalized measurement of how the two are linearly related. 
 
-
-* We did not find any correlation for Flesch-Kincaid, Bormuth, Mean Cloze, Unfamiliar words readability grades with the popularity data.
+* We did not find any significant correlation for Flesch-Kincaid, Bormuth, Mean Cloze, Unfamiliar words readability grades with the popularity data.
 ![](https://github.com/lindaboeckhout/What-makes-a-classic-Group-A-From-Objects-to-Data/blob/master/correlation.jpeg?raw=true)
 * We did find a slight correlation between ARI and weighed ratings.
 ![](https://github.com/lindaboeckhout/What-makes-a-classic-Group-A-From-Objects-to-Data/blob/master/Scatterplot%20overall%20success%20vs%20ARI.jpeg?raw=true)
